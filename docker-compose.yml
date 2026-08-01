@@ -1,0 +1,12 @@
+services:
+  ocrd:
+    image: ocrd/all:maximum
+    volumes:
+      - ./tmp/ocrd_workspace:/data
+    working_dir: /data
+
+  marker:
+    image: marker-local:latest
+    volumes:
+      - ./tmp/marker_input:/data/input:ro
+      - ./tmp/marker_output:/data/output

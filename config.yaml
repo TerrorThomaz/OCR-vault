@@ -1,0 +1,14 @@
+obsidian_vault: /home/thomas/Test/main/Obsidian-vault
+input_dir: ./input
+output_subdir: OCR-Imports
+ocrd_image: ocrd/all:maximum
+marker_image: marker-local:latest
+preprocessing:
+  binarize: true
+  deskew: true
+  denoise: true
+  crop: false
+marker:
+  mode: balanced
+  force_ocr: true
+  paginate_output: true
